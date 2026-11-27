@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "ignoreDeprecations": "6.0",
+    "esModuleInterop": true,
+    "target": "esnext",
+    "lib": ["esnext"],
+    "types": ["node", "jest"],
+    "strict": true,
+    "isolatedModules": true,
+    "skipLibCheck": true
+  }
+}

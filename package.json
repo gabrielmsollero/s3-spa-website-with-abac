@@ -1,0 +1,24 @@
+{
+  "name": "test-cognito",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.34.9",
+  "devDependencies": {
+    "@aws-sdk/client-cognito-identity-provider": "^3.1178.0",
+    "@aws-sdk/client-s3": "^3.1178.0",
+    "@aws-sdk/credential-providers": "^3.1178.0",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^26.6.11",
+    "dotenv": "^18.0.10",
+    "jest": "^30.0.5",
+    "ts-jest": "^29.4.15",
+    "typescript": "^6.0.3",
+    "zod": "^4.6.7"
+  }
+}
